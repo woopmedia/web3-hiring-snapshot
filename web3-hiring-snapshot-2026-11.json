@@ -1,0 +1,188 @@
+{
+  "month": "2026-11",
+  "snapshotDate": "2026-11-30",
+  "sourceUrl": "https://jobs3.io/reports/2026-11/",
+  "total": 233,
+  "employers": 34,
+  "remoteShare": 0.2,
+  "remoteShareWithNoStatedRestriction": 0.07,
+  "withSalary": 45,
+  "topCompanies": [
+    [
+      "Binance",
+      75
+    ],
+    [
+      "CertiK",
+      25
+    ],
+    [
+      "OKX",
+      21
+    ],
+    [
+      "TRM Labs",
+      21
+    ],
+    [
+      "Phantom",
+      16
+    ],
+    [
+      "Consensys",
+      13
+    ],
+    [
+      "Coinbase",
+      12
+    ],
+    [
+      "Keyfactor, Inc.",
+      5
+    ],
+    [
+      "Notabene",
+      5
+    ],
+    [
+      "Fin",
+      4
+    ]
+  ],
+  "categories": [
+    [
+      "Crypto",
+      153
+    ],
+    [
+      "Web3 Developer",
+      49
+    ],
+    [
+      "Web3 Marketing",
+      24
+    ],
+    [
+      "Web3 Design",
+      5
+    ],
+    [
+      "Blockchain Developer",
+      1
+    ],
+    [
+      "Community Manager",
+      1
+    ]
+  ],
+  "skillsAndTopics": [
+    [
+      "Python",
+      37
+    ],
+    [
+      "AML / KYC",
+      34
+    ],
+    [
+      "Smart contracts",
+      34
+    ],
+    [
+      "Security audits",
+      24
+    ],
+    [
+      "DeFi",
+      20
+    ],
+    [
+      "SQL",
+      20
+    ],
+    [
+      "Ethereum",
+      16
+    ],
+    [
+      "TypeScript",
+      15
+    ],
+    [
+      "AWS",
+      14
+    ],
+    [
+      "Rust",
+      14
+    ]
+  ],
+  "regions": [
+    [
+      "USA",
+      60
+    ],
+    [
+      "Hong Kong",
+      32
+    ],
+    [
+      "Singapore",
+      28
+    ],
+    [
+      "APAC",
+      22
+    ],
+    [
+      "EMEA",
+      22
+    ],
+    [
+      "UAE",
+      21
+    ],
+    [
+      "No stated restriction",
+      17
+    ],
+    [
+      "Europe",
+      11
+    ],
+    [
+      "Malaysia",
+      10
+    ],
+    [
+      "Remote - USA",
+      10
+    ],
+    [
+      "UK",
+      10
+    ],
+    [
+      "EMEA - Remote",
+      9
+    ]
+  ],
+  "sources": [
+    [
+      "Jobicy",
+      189
+    ],
+    [
+      "Greenhouse",
+      24
+    ],
+    [
+      "Ashby",
+      18
+    ],
+    [
+      "Remote OK",
+      2
+    ]
+  ]
+}

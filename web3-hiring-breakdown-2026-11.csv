@@ -1,0 +1,43 @@
+snapshot_month,dimension,value,listings,share_of_all_listings
+2026-11,company,Binance,75,0.322
+2026-11,company,CertiK,25,0.107
+2026-11,company,OKX,21,0.090
+2026-11,company,TRM Labs,21,0.090
+2026-11,company,Phantom,16,0.069
+2026-11,company,Consensys,13,0.056
+2026-11,company,Coinbase,12,0.052
+2026-11,company,"Keyfactor, Inc.",5,0.021
+2026-11,company,Notabene,5,0.021
+2026-11,company,Fin,4,0.017
+2026-11,category,Crypto,153,0.657
+2026-11,category,Web3 Developer,49,0.210
+2026-11,category,Web3 Marketing,24,0.103
+2026-11,category,Web3 Design,5,0.021
+2026-11,category,Blockchain Developer,1,0.004
+2026-11,category,Community Manager,1,0.004
+2026-11,skill_or_topic,Python,37,0.159
+2026-11,skill_or_topic,AML / KYC,34,0.146
+2026-11,skill_or_topic,Smart contracts,34,0.146
+2026-11,skill_or_topic,Security audits,24,0.103
+2026-11,skill_or_topic,DeFi,20,0.086
+2026-11,skill_or_topic,SQL,20,0.086
+2026-11,skill_or_topic,Ethereum,16,0.069
+2026-11,skill_or_topic,TypeScript,15,0.064
+2026-11,skill_or_topic,AWS,14,0.060
+2026-11,skill_or_topic,Rust,14,0.060
+2026-11,region,USA,60,0.258
+2026-11,region,Hong Kong,32,0.137
+2026-11,region,Singapore,28,0.120
+2026-11,region,APAC,22,0.094
+2026-11,region,EMEA,22,0.094
+2026-11,region,UAE,21,0.090
+2026-11,region,No stated restriction,17,0.073
+2026-11,region,Europe,11,0.047
+2026-11,region,Malaysia,10,0.043
+2026-11,region,Remote - USA,10,0.043
+2026-11,region,UK,10,0.043
+2026-11,region,EMEA - Remote,9,0.039
+2026-11,source,Jobicy,189,0.811
+2026-11,source,Greenhouse,24,0.103
+2026-11,source,Ashby,18,0.077
+2026-11,source,Remote OK,2,0.009
